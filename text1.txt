@@ -1,1 +1,2 @@
 This is my first file
+Extra data inserted into file 1
